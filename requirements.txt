@@ -1,0 +1,11 @@
+mysql-connector-python
+numpy
+pandas
+pymongo
+requests
+jupyter
+matplotlib
+seaborn
+plotly
+openpyxl
+streamlit
